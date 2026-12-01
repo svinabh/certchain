@@ -318,7 +318,18 @@
       "previous_hash": "000059979002f20f9d5ac860933905e026bdf45a7b765ed0accf25cd045ab643",
       "nonce": 700,
       "hash": "00002dd3d74e7d319982e60b9b4ad2b781343f7f85ea79a3eef4e1685db3f96a"
+    },
+    {
+      "version": 1,
+      "index": 29,
+      "timestamp": 1796093964.76636,
+      "records": [
+        "CHAIN-HEARTBEAT #29 | 2026-12-01 02:59:24 UTC"
+      ],
+      "previous_hash": "00002dd3d74e7d319982e60b9b4ad2b781343f7f85ea79a3eef4e1685db3f96a",
+      "nonce": 64182,
+      "hash": "0000f1f2621262a1393357b88c1ad859172d0c1d19fdddd31616b9bcf7320f07"
     }
   ],
-  "length": 29
+  "length": 30
 }
